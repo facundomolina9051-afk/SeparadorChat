@@ -1,0 +1,16 @@
+name: SeparadorChat
+version: '1.0'
+main: com.ejemplo.separadorchat.SeparadorChat
+api-version: '26.3'
+commands:
+  jtchat:
+    description: Junta dos mundos para compartir chat, tablist, jugadores y muertes
+    usage: /jtchat <mundo_origen> <mundo_destino>
+    permission: separadorchat.admin
+  stats:
+    description: Muestra tus kills y muertes en el mundo actual
+    usage: /stats
+permissions:
+  separadorchat.admin:
+    description: Permite administrar SeparadorChat
+    default: op
