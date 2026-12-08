@@ -1,0 +1,6 @@
+# Configuración de SeparadorChat
+# Los mundos _nether, _the_end y _end se juntan automáticamente con su mundo principal.
+# También puedes juntar mundos manualmente usando /jtchat <mundo_origen> <mundo_destino>
+
+juntados: {}
+stats: {}
